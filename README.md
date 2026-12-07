@@ -76,6 +76,7 @@ export default defineNuxtConfig({
 ```
 
 under the vite config in `nuxt.config.ts` configure dexie:
+
 ```ts
 vite: {
     resolve: {
@@ -87,6 +88,7 @@ vite: {
 ```
 
 add the following line to your main CSS file:
+
 ```css
 @import "@dcc-bs/audio-recorder.bs.js";
 ```
@@ -291,7 +293,7 @@ The component exposes the following methods and reactive properties via template
 | `isStarting`             | `Ref<boolean>`                  | True while the recording starts (devices, permission prompt)                                                                                   |
 | `isProcessing`           | `Ref<boolean>`                  | True while a stopped recording is being finished                                                                                               |
 | `isBusy`                 | `ComputedRef<boolean>`          | Starting, recording, finishing or storing a pause: audio would be lost if the page went away. Use it to guard navigation or keep a dialog open |
-| `isActive`               | `ComputedRef<boolean>`          | Holds a session: starting, recording, paused or finishing. A new start is ignored while true |
+| `isActive`               | `ComputedRef<boolean>`          | Holds a session: starting, recording, paused or finishing. A new start is ignored while true                                                   |
 | `startRecording`         | `() => Promise<void>`           | Method to start audio recording                                                                                                                |
 | `isPaused`               | `Ref<boolean>`                  | True while the recording is paused                                                                                                             |
 | `isSavingPause`          | `Ref<boolean>`                  | True while a pause is still being stored                                                                                                       |
@@ -436,6 +438,7 @@ The explorer emits `deleted` (`sessionId`) after a session was deleted, by its D
 #### Usage Examples
 
 **Basic usage:**
+
 ```vue
 <template>
   <AudioSessionExplorer />
@@ -443,6 +446,7 @@ The explorer emits `deleted` (`sessionId`) after a session was deleted, by its D
 ```
 
 **With custom actions:**
+
 ```vue
 <script setup lang="ts">
 import type { CustomAction } from '@dcc-bs/audio-recorder.bs.js'
@@ -480,6 +484,7 @@ const customActions: CustomAction[] = [
 ```
 
 **Hide default buttons and use custom actions only:**
+
 ```vue
 <script setup>
 const customActions = [
@@ -506,6 +511,7 @@ const customActions = [
 ```
 
 **Using the actions slot for maximum control:**
+
 ```vue
 <template>
   <AudioSessionExplorer>
@@ -526,6 +532,7 @@ const customActions = [
 ```
 
 **Combining custom actions with slot:**
+
 ```vue
 <script setup>
 const customActions = [
@@ -634,6 +641,7 @@ The module uses a modern AudioWorklet-based architecture for high-quality PCM au
 4. **Final Concatenation**: On recording completion, all MP3 chunks are concatenated into a single MP3 file
 
 This architecture provides:
+
 - **Lower memory footprint** compared to MediaRecorder blob accumulation
 - **Better iOS compatibility** with AudioWorklet support
 - **Flexible chunk intervals** for customizable storage patterns
@@ -642,6 +650,7 @@ This architecture provides:
 ### Database Schema
 
 **AudioSession**: Tracks recording metadata
+
 - `id`, `name`, `createdAt`, `chunkCount`, `totalSize`
 - `chunkIds`: Array maintaining chunk order
 - `sampleRate`, `numChannels`: PCM metadata for reconstruction
@@ -649,24 +658,25 @@ This architecture provides:
 - `duration`: seconds of audio stored, `pausedAt`, `source`
 
 **AudioChunk**: Stores MP3 audio chunks
+
 - `id`, `sessionId`, `createdAt`
 - `buffer`: ArrayBuffer containing MP3 data
 
 ## Project Structure
 
 - `src/`: Main module source code
-  - `module.ts`: Nuxt module entry point
-  - `runtime/`: Runtime components and composables
-    - `assets/`: AudioWorklet processor files
-    - `components/`: Vue components for audio recording
-    - `composables/`: Audio recording composables and FFmpeg integration
-    - `services/`: Audio storage and database services
-    - `utils/`: Utility functions for microphone handling and PCM processing
-    - `lang/`: Internationalization files
+    - `module.ts`: Nuxt module entry point
+    - `runtime/`: Runtime components and composables
+        - `assets/`: AudioWorklet processor files
+        - `components/`: Vue components for audio recording
+        - `composables/`: Audio recording composables and FFmpeg integration
+        - `services/`: Audio storage and database services
+        - `utils/`: Utility functions for microphone handling and PCM processing
+        - `lang/`: Internationalization files
 - `playground/`: Development playground and examples
 - `tests/`: Unit and integration tests
-  - `e2e/`: End-to-end tests with Playwright
-  - `nuxt/`: Nuxt-specific tests
+    - `e2e/`: End-to-end tests with Playwright
+    - `nuxt/`: Nuxt-specific tests
 
 ## Release
 
