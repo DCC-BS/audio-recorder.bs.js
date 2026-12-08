@@ -79,7 +79,7 @@
     },
     "devDependencies": {
         "@biomejs/biome": "2.6.9",
-        "@nuxt/devtools": "4.2.2",
+        "@nuxt/devtools": "4.3.0",
         "@nuxt/kit": "^4.5.0",
         "@nuxt/module-builder": "1.0.4",
         "@nuxt/schema": "4.7.1",
