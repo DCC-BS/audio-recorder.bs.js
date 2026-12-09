@@ -85,7 +85,7 @@
         "@nuxt/schema": "4.7.1",
         "@nuxt/test-utils": "4.4.0",
         "@nuxtjs/i18n": "^10.5.0",
-        "@playwright/test": "1.65.1",
+        "@playwright/test": "1.65.2",
         "@types/node": "26.6.5",
         "@vitest/coverage-v8": "5.1.2",
         "@vue/test-utils": "^2.4.11",
