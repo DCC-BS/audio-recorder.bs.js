@@ -1,6 +1,6 @@
 [tools]
 bun = "1.4.5"
-node = "24.23.0"
+node = "26.14.0"
 usage = "7.5.0"
 
 [hooks]
