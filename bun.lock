@@ -37,7 +37,7 @@
         "@nuxt/kit": "^4.0.0",
         "@nuxt/ui": "^4.12.0",
         "@nuxtjs/i18n": "^10.0.0",
-        "motion-v": "2.14.0",
+        "motion-v": "2.14.1",
       },
     },
   },
@@ -1294,7 +1294,7 @@
 
     "motion-utils": ["motion-utils@15.0.0", "", {}, "sha512-n1UOgSR8ec3XouH9/QG9JCPYgnzzETEAYtbb1CzMHgm2n2hz+udAY30PzyecDOsSBd8Mh7ZdOq3VwyqQieAnFg=="],
 
-    "motion-v": ["motion-v@2.14.0", "", { "dependencies": { "framer-motion": "~15.0.2", "hey-listen": "^1.0.8", "motion-dom": "~15.0.2", "motion-utils": "~15.0.0" }, "peerDependencies": { "@vueuse/core": ">=10.0.0", "vue": ">=3.0.0" } }, "sha512-G+5c7+g5Zc0KG+i+iwcQ3fKh3QJNzENOO9eUGF2ipEk3l5dfhjrQwcAI7V0P2Krj1EaGigjLsirkxO6wLZc/rA=="],
+    "motion-v": ["motion-v@2.14.1", "", { "dependencies": { "framer-motion": "~15.0.2", "hey-listen": "^1.0.8", "motion-dom": "~15.0.2", "motion-utils": "~15.0.0" }, "peerDependencies": { "@vueuse/core": ">=10.0.0", "vue": ">=3.0.0" } }, "sha512-qyVHvqCLvKJLD1cu4HI1vGH1zdXXJFbHNt2vb6GxTBAJ3Ejg9z1ENaXRHQuVlkQcfqJuwgy3NsbrC02AjSdwmA=="],
 
     "mri": ["mri@1.2.0", "", {}, "sha512-tzzskb3bG8LvYGFF/mDTpq3jpI6Q9wc3LEmBaghu+DdCssd1FakN7Bc0hVNmEyGq1bq3RgfkCb3cmQLpNPOroA=="],
 
