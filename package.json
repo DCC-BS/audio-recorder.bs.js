@@ -71,7 +71,7 @@
     },
     "dependencies": {
         "@ffmpeg/ffmpeg": "0.12.15",
-        "@ffmpeg/util": "0.12.2",
+        "@ffmpeg/util": "0.13.0",
         "baseline-browser-mapping": "^2.10.0",
         "caniuse-lite": "^1.0.30001776",
         "dexie": "4.4.7",
