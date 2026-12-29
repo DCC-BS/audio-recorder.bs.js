@@ -78,7 +78,7 @@
         "rollup-plugin-import-css": "4.2.1"
     },
     "devDependencies": {
-        "@biomejs/biome": "2.6.11",
+        "@biomejs/biome": "2.6.12",
         "@nuxt/devtools": "4.4.0",
         "@nuxt/kit": "^4.5.0",
         "@nuxt/module-builder": "1.0.4",
