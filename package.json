@@ -70,7 +70,7 @@
         "test:e2e:ui": "playwright test --ui"
     },
     "dependencies": {
-        "@ffmpeg/ffmpeg": "0.12.15",
+        "@ffmpeg/ffmpeg": "0.13.0",
         "@ffmpeg/util": "0.12.2",
         "baseline-browser-mapping": "^2.10.0",
         "caniuse-lite": "^1.0.30001776",
